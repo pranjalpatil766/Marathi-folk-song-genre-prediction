@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Environment
+.env
+
+# Build
+build/
+dist/
+
+# Ignore ALL pickle/model files
+*.pkl
+!backend/ml_models/*.pkl
+*.joblib
+
+
+# Ignore datasets/audio
+datasets/
+audio/
+*.wav
+*.mp3
